@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\conno\\OneDrive - C2k (1)\\Documents\\Visual Studio 2019\\PwC forms\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D5A399-3DB9-4584-BFFC-2FA8E0D407E1}|PwC forms\\PwC forms.csproj|c:\\users\\conno\\onedrive - c2k (1)\\documents\\visual studio 2019\\pwc forms\\pwc forms\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D5A399-3DB9-4584-BFFC-2FA8E0D407E1}|PwC forms\\PwC forms.csproj|solutionrelative:pwc forms\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D5A399-3DB9-4584-BFFC-2FA8E0D407E1}|PwC forms\\PwC forms.csproj|C:\\Users\\conno\\OneDrive - C2k (1)\\Documents\\Visual Studio 2019\\PwC forms\\pwc forms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D5A399-3DB9-4584-BFFC-2FA8E0D407E1}|PwC forms\\PwC forms.csproj|solutionrelative:pwc forms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D5A399-3DB9-4584-BFFC-2FA8E0D407E1}|PwC forms\\PwC forms.csproj|C:\\Users\\conno\\OneDrive - C2k (1)\\Documents\\Visual Studio 2019\\PwC forms\\pwc forms\\frmemployeequiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A4D5A399-3DB9-4584-BFFC-2FA8E0D407E1}|PwC forms\\PwC forms.csproj|solutionrelative:pwc forms\\frmemployeequiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D5A399-3DB9-4584-BFFC-2FA8E0D407E1}|PwC forms\\PwC forms.csproj|C:\\Users\\conno\\OneDrive - C2k (1)\\Documents\\Visual Studio 2019\\PwC forms\\pwc forms\\frmremoveemployees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D5A399-3DB9-4584-BFFC-2FA8E0D407E1}|PwC forms\\PwC forms.csproj|solutionrelative:pwc forms\\frmremoveemployees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Global.cs",
+              "DocumentMoniker": "C:\\Users\\conno\\OneDrive - C2k (1)\\Documents\\Visual Studio 2019\\PwC forms\\PwC forms\\Global.cs",
+              "RelativeDocumentMoniker": "PwC forms\\Global.cs",
+              "ToolTip": "C:\\Users\\conno\\OneDrive - C2k (1)\\Documents\\Visual Studio 2019\\PwC forms\\PwC forms\\Global.cs",
+              "RelativeToolTip": "PwC forms\\Global.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T20:31:38.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\conno\\OneDrive - C2k (1)\\Documents\\Visual Studio 2019\\PwC forms\\PwC forms\\Program.cs",
+              "RelativeDocumentMoniker": "PwC forms\\Program.cs",
+              "ToolTip": "C:\\Users\\conno\\OneDrive - C2k (1)\\Documents\\Visual Studio 2019\\PwC forms\\PwC forms\\Program.cs",
+              "RelativeToolTip": "PwC forms\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T05:38:50.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmEmployeeQuiz.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\conno\\OneDrive - C2k (1)\\Documents\\Visual Studio 2019\\PwC forms\\PwC forms\\frmEmployeeQuiz.cs",
+              "RelativeDocumentMoniker": "PwC forms\\frmEmployeeQuiz.cs",
+              "ToolTip": "C:\\Users\\conno\\OneDrive - C2k (1)\\Documents\\Visual Studio 2019\\PwC forms\\PwC forms\\frmEmployeeQuiz.cs [Design]",
+              "RelativeToolTip": "PwC forms\\frmEmployeeQuiz.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T05:30:07.844Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmRemoveEmployees.cs",
+              "DocumentMoniker": "C:\\Users\\conno\\OneDrive - C2k (1)\\Documents\\Visual Studio 2019\\PwC forms\\PwC forms\\frmRemoveEmployees.cs",
+              "RelativeDocumentMoniker": "PwC forms\\frmRemoveEmployees.cs",
+              "ToolTip": "C:\\Users\\conno\\OneDrive - C2k (1)\\Documents\\Visual Studio 2019\\PwC forms\\PwC forms\\frmRemoveEmployees.cs",
+              "RelativeToolTip": "PwC forms\\frmRemoveEmployees.cs",
+              "ViewState": "AgIAACYBAAAAAAAAAAAhwLsAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T04:39:50.545Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+1
+What does PwC stand for?
+PalsWorkingCooperatively
+PowerwaterhouseCoopers
+PawningworldCopper
+PricewaterhouseCoopers
+2
+What industry does PwC primarily work in?
+Pharmacy
+Tech
+Fashion
+Professional services
+3
+Which is a founder of PwC?
+Price WaterHouse
+Channing Tatum
+Mohamed Kande
+William Cooper
+4
+Which is a chairman of PwC?
+Edwin Waterhouse
+Price Waterhouse
+Channing Tatum
+Mohamed Kande
+5
+Which is NOT a service provided by PwC?
+Tax advisory
+Accounting
+Legal Services
+Channing Tatum
+6
+Where are our headquarters located?
+Belfast
+Dubai
+New York City
+London
+7
+When did PwC begin as an entity?
+2010
+1854
+1894
+1998
+8
+What is our main programming language for developing robust applications?
+C#
+Python
+Rust
+Java
+9
+Which of these are NOT a programming language?
+C++
+Javascript
+Basic
+HTML
+10
+What does JPEG stand for?
+Joint Photographic Bitmap File
+Image File
+Joint Portable Experts Group
+Joint Photographic Experts Group
+11
+Which describes a feature of inheritance?
+Financial gain
+Instantiation
+Encapsulation
+Derived classes
+12
+Identify one of the 'four pillars' of OOP
+Methods
+Classes
+Objects
+Abstraction
+13
+What does OOP mean?
+Operating Overly Poorly
+Oops...
+A programming language
+Object Oriented Programming
+14
+Identify a feature of an IDE.
+Integrated Development Environment
+AI
+Ability to design a GUI
+Intellisense
+15
+What does XML stand for?
+Extra Mild Language
+Example Markup Language
+Eternal Markup Language
+Extensible Markup Language
+16
+Which statement best describes object in relation to class?
+The same
+Instance of an object
+A template for a class
+Instance of a class
+17
+Which data type would you use to represent currency?
+Int
+Boolean
+String
+Double
+18
+The body of a while loop can consist of...
+a. A single instruction
+b. A block of instructions
+d. Neither a nor b
+c. Either a or b
+19
+Which statement correctly declares a 2D intger array in C#?
+int[][] MyArray
+array int[][]
+int[2] myArray
+int[,] myArray
+20
+Identify the base class for all exceptions.
+System.IOException
+System.ArithmaticException
+System.FormatException
+System.Exception
+21
+What is intellisense typically used for in programming?
+Recognise incorrect syntax
+Making code more readable
+Automatically indent the following line
+Suggest and complete functions
+22
+Identify which is a property of Unicode:
+7-bit system
+128 characters
+Faster processing
+All languages available
+23
+What is multimedia authoring?
+c. Development of websites
+d. Development of applications
+b. Neither c or d
+a. Both c and d
+24
+What is a feature of hypermedia?
+Always blue
+Used to make websites
+Can only be in text form
+Can link to external content
+25
+What is authoring software?
+An IDE
+A programming language
+An interface
+Used to assist with web design
+26
+Identify a feature of a super class.
+A more powerful type of class
+Cannot be instantiated
+To inherit from a base class
+To be inherited from by a base class
+27
+What does 'public' mean in properties?
+Cannot be accessed from other classes
+Can more easily be seen by the user
+Cannot be changed during run-time
+Can be accessed from other classes
+28
+Identify a feature of prototyping.
+Complete version of a system
+Must be fully functional
+End-user cannot give feedback
+Still in development
+29
+What is a navigational structure?
+How the user interacts
+The demographic for the app
+Diagram showing layout of pages
+Diagram showing pathways
+30
+Identify a non-optimised file format.
+MP3
+PDF
+AVI
+BMP
+31
+What are two types of network layer firewalls?
+Anomaly and signature
+Mandatory and discretionary
+Dynamic and static
+Stateful and stateless
+32
+Which of the following attacks requires a carrier file to self-replicate?
+Virus
+Spam
+Trojan
+Worm
+33
+Which of the following is NOT a type of virus?
+Tunneling
+Boot sector
+Macro
+Wrapper
+34
+What information do you need to set up a wireless access point?
+ARP
+IP address
+MAC address
+SSID
+35
+What are two types of intrusion prevention systems?
+Passive and active
+Anomaly and signature
+Internal and external
+Host and network
+36
+Which data type is used to create a variable storing text?
+str
+myString
+Txt
+string

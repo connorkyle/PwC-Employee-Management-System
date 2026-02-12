@@ -1,0 +1,88 @@
+1
+Put these digital image resolutions in ascending order:
+4K
+1080p
+720p
+Greatest:
+
+Least:
+2
+Put these file-size measurements in ascending order:
+Petabyte
+Terrabyte
+Gigabyte
+Greatest:
+
+Least:
+3
+Order the following programming languages by their year of release:
+Java
+Python
+C
+Newest:
+
+Oldest:
+4
+Rank the following network types by their coverage size (smallest to largest):
+WAN
+MAN
+LAN
+Largest:
+
+Smallest:
+5
+Arrange these software testing types in the sequence they are typically performed:
+Unit testing
+Integration testing
+Acceptance testing
+First:
+
+Last:
+6
+In the order of when it is completed, how does a compiler execute code?
+Read
+Execute
+Discard
+First:
+
+Last:
+7
+Which of the following are an example of:
+Excel
+CPU
+C++
+A software application:
+An item of hardware:
+A programming language:
+8
+Insert the correct term for each statement:
+Sequence
+Statement
+Method
+A __ is a control structure in which a set of instructions is executed in order.
+A __ is a single instruction within a program.
+A __ is a set of instructions that performs a specific process for a program.
+9
+Link the sub-classes to the base classes:
+Dog
+Car
+Shirt
+Animal:
+Vehicle:
+Clothing:
+10
+Insert the correct term for each statement:
+Encapsulation
+Derived
+Super
+___ means that a group of members are treated as a single unit or object.
+Inheritance describes the ability to create new ___ classes,
+based on an existing ___ class.
+11
+Insert the correct term for each statement:
+Instantiation
+Overriding
+Interfaces
+___ is the creation of an object to the design of a class.
+Customising a base method within a sub-class is called ___.
+Multiple inheritance is implemented in C#/Java via ___.

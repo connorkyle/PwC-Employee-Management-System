@@ -1,0 +1,42 @@
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC forms.csproj.AssemblyReference.cache
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmLogin.resources
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmEditEmployees.resources
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmEmployeeQuiz.resources
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmMainMenu.resources
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmQuizQ1.resources
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.Properties.Resources.resources
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC forms.csproj.GenerateResource.cache
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC forms.csproj.CoreCompileInputs.cache
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmQuizQ2.resources
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\bin\Debug\PwC forms.exe.config
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\bin\Debug\PwC forms.exe
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\bin\Debug\PwC forms.pdb
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC forms.csproj.AssemblyReference.cache
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmLogin.resources
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmEditEmployees.resources
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmEmployeeQuiz.resources
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmMainMenu.resources
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmQuizQ1.resources
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmQuizQ2.resources
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmQuizQ3.resources
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.Properties.Resources.resources
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC forms.csproj.GenerateResource.cache
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC forms.csproj.CoreCompileInputs.cache
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC forms.exe
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC forms.pdb
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\bin\Debug\PwC forms.exe.config
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\bin\Debug\PwC forms.exe
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\bin\Debug\PwC forms.pdb
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmQuizQ3.resources
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC forms.exe
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC forms.pdb
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmMedicalForm.resources
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmMedicalForm.resources
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmRemoveEmployees.resources
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmReports.resources
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmRemoveEmployees.resources
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmReports.resources
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmPaycheck.resources
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmPaycheck.resources
+C:\Users\conno\OneDrive - C2k (1)\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmHelp.resources
+C:\Users\ckyle564\OneDrive - C2k\Documents\Visual Studio 2019\PwC forms\PwC forms\obj\Debug\PwC_forms.frmHelp.resources
